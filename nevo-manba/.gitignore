@@ -1,0 +1,9 @@
+# Yuklab olinadigan va qayta quriladigan narsalar — git'ga tushmasin
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
+__pycache__/
+*.pyc

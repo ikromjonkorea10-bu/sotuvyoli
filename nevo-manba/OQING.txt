@@ -1,0 +1,50 @@
+NEVO GROUP SAYTI — MANBA KOD
+============================
+
+Bu papkada saytning ASL KODI turadi. Yonidagi "nevo" papkasi —
+shu koddan yasalgan TAYYOR sayt (uni qo'lda tahrirlamang).
+
+ISHGA TUSHIRISH (birinchi marta)
+---------------------------------
+  npm install
+
+O'ZGARTIRISH KIRITISH
+---------------------
+  npm run dev        -> brauzerda ko'rib turib tahrirlash
+  npm run build      -> tayyor saytni yasash (out\ papkasiga)
+  npm run qa         -> 15 ta avtomatik test
+
+Build qilganda NEXT_PUBLIC_BASE_PATH=/nevo bo'lishi SHART:
+  set NEXT_PUBLIC_BASE_PATH=/nevo && npm run build
+
+NARX VA MAHSULOT QO'SHISH
+--------------------------
+  1. scripts\nevo-prays.txt ni oching
+  2. Bo'lim sarlavhasi:
+     ## bo'lim :: ichki bo'lim :: brend :: birlik :: chizma :: rasm :: ruscha kalit so'zlar
+  3. Mahsulot qatori:
+     Mahsulot nomi | narx | UZS
+  4. python scripts\import_nevo.py
+  5. npm run build
+
+RASM QO'SHISH
+-------------
+  Prays varaqidan kesish:  scripts\prays-varaqlari\ ga rasmni tashlab,
+  scripts\kesish.py ichidagi MAP ga qator qo'shing, keyin:
+     python scripts\kesish.py
+
+  Tayyor foto papkasi bo'lsa:
+     python scripts\import_photos.py "C:\...\fotolar"
+
+QAYSI FAYLNI QO'LDA O'ZGARTIRISH
+---------------------------------
+  Telefon, Instagram, yetkazish hududi -> lib\business.ts
+  Filiallar                            -> data\branches.json
+  Sayt manzili (domen ulanganda)       -> lib\seo.ts, SITE_URL
+  Analitika                            -> lib\analytics.ts
+
+  data\products.json QO'LDA TAHRIRLANMAYDI — u skriptdan hosil bo'ladi.
+
+TO'LIQ YO'RIQNOMA
+-----------------
+  Desktop\"NEVO - DEMO.txt"

@@ -1,0 +1,674 @@
+# NEVO GROUP — mijozdan kelgan prays (13 ta varaq, 12.09.2026)
+#
+# Manba: NEVO GROUP / OOO "SANTEX MAKON" (Termiz, Toshkent) prays varaqlari.
+# Sana: 17.05.2026 – 18.08.2026 oralig'ida chiqarilgan.
+#
+# FORMAT
+#   ## bo'lim :: ichki bo'lim :: brend :: birlik :: chizma :: rasm :: ruscha kalit so'zlar
+#   Mahsulot nomi | narx | valyuta
+#
+# Valyuta: UZS yoki USD. USD bo'lganlari import paytida so'mga o'giriladi.
+# Bu fayl QO'LDA yozilgan — prays rasmlaridan ko'chirilgan.
+
+## Truba va fitinglar :: Trubalar :: NEVO :: metr :: truba :: ppr-truba-pn16 :: труба,ппр,pp-r,полипропилен
+PP-R truba PN16 sovuq suv d20 | 6000 | UZS
+PP-R truba PN16 sovuq suv d25 | 9000 | UZS
+PP-R truba PN16 sovuq suv d32 | 14000 | UZS
+PP-R truba PN16 sovuq suv d40 | 22000 | UZS
+PP-R truba PN16 sovuq suv d50 | 35000 | UZS
+PP-R truba PN16 sovuq suv d63 | 56000 | UZS
+PP-R truba PN16 sovuq suv d75 | 84000 | UZS
+PP-R truba PN16 sovuq suv d90 | 130000 | UZS
+PP-R truba PN16 sovuq suv d110 | 200000 | UZS
+
+## Truba va fitinglar :: Trubalar :: NEVO :: metr :: truba :: ppr-truba-pn20 :: труба,композит,гвс,горячая
+PP-R kompozit truba PN20 issiq suv d20 | 7000 | UZS
+PP-R kompozit truba PN20 issiq suv d25 | 10000 | UZS
+PP-R kompozit truba PN20 issiq suv d32 | 17000 | UZS
+PP-R kompozit truba PN20 issiq suv d40 | 27000 | UZS
+PP-R kompozit truba PN20 issiq suv d50 | 42000 | UZS
+PP-R kompozit truba PN20 issiq suv d63 | 68000 | UZS
+PP-R kompozit truba PN20 issiq suv d75 | 105000 | UZS
+PP-R kompozit truba PN20 issiq suv d90 | 150000 | UZS
+PP-R kompozit truba PN20 issiq suv d110 | 241000 | UZS
+
+## Truba va fitinglar :: Trubalar :: NEVO :: metr :: truba :: ppr-truba-pn10 :: труба,хвс,холодная
+PP-R truba PN10 sovuq suv d32 | 11000 | UZS
+PP-R truba PN10 sovuq suv d40 | 17000 | UZS
+PP-R truba PN10 sovuq suv d50 | 26000 | UZS
+PP-R truba PN10 sovuq suv d63 | 41000 | UZS
+PP-R truba PN10 sovuq suv d75 | 60000 | UZS
+PP-R truba PN10 sovuq suv d90 | 95000 | UZS
+PP-R truba PN10 sovuq suv d110 | 140000 | UZS
+
+## Truba va fitinglar :: Trubalar :: AQUA LINE :: metr :: truba :: aqua-truba-pn16 :: труба,ппр,хвс
+AQUA LINE PPR truba PN16 sovuq suv d20 | 4945 | UZS
+AQUA LINE PPR truba PN16 sovuq suv d25 | 6900 | UZS
+AQUA LINE PPR truba PN16 sovuq suv d32 | 11040 | UZS
+AQUA LINE PPR truba PN16 sovuq suv d40 | 18400 | UZS
+AQUA LINE PPR truba PN16 sovuq suv d50 | 28175 | UZS
+AQUA LINE PPR truba PN16 sovuq suv d63 | 43700 | UZS
+
+## Truba va fitinglar :: Trubalar :: AQUA LINE :: metr :: truba :: aqua-truba-pn20 :: труба,гвс,горячая
+AQUA LINE PPR truba PN20 issiq suv d20 | 5980 | UZS
+AQUA LINE PPR truba PN20 issiq suv d25 | 7820 | UZS
+AQUA LINE PPR truba PN20 issiq suv d32 | 12075 | UZS
+AQUA LINE PPR truba PN20 issiq suv d40 | 18800 | UZS
+AQUA LINE PPR truba PN20 issiq suv d50 | 28800 | UZS
+AQUA LINE PPR truba PN20 issiq suv d63 | 53000 | UZS
+
+## Truba va fitinglar :: Trubalar :: AQUA LINE :: metr :: truba :: aqua-truba-pn10 :: труба,хвс
+AQUA LINE truba PN10 sovuq suv d32 | 9660 | UZS
+AQUA LINE truba PN10 sovuq suv d40 | 14375 | UZS
+AQUA LINE truba PN10 sovuq suv d50 | 22425 | UZS
+AQUA LINE truba PN10 sovuq suv d63 | 34730 | UZS
+
+## Truba va fitinglar :: PPR fitinglar :: AQUA LINE :: dona :: mufta :: fit-mufta :: муфта,ппр
+AQUA LINE mufta d20 | 586 | UZS
+AQUA LINE mufta d25 | 841 | UZS
+AQUA LINE mufta d32 | 1476 | UZS
+AQUA LINE mufta d40 | 2617 | UZS
+AQUA LINE mufta d50 | 4758 | UZS
+AQUA LINE mufta d63 | 8468 | UZS
+
+## Truba va fitinglar :: PPR fitinglar :: AQUA LINE :: dona :: burchak :: fit-burchak :: отвод,угол,90
+AQUA LINE burchak 90 daraja d20 | 732 | UZS
+AQUA LINE burchak 90 daraja d25 | 1053 | UZS
+AQUA LINE burchak 90 daraja d32 | 2051 | UZS
+AQUA LINE burchak 90 daraja d40 | 3965 | UZS
+AQUA LINE burchak 90 daraja d50 | 6543 | UZS
+AQUA LINE burchak 90 daraja d63 | 12583 | UZS
+
+## Truba va fitinglar :: PPR fitinglar :: AQUA LINE :: dona :: burchak :: fit-burchak-45 :: пол отвод,45
+AQUA LINE burchak 45 daraja d20 | 705 | UZS
+AQUA LINE burchak 45 daraja d25 | 1029 | UZS
+AQUA LINE burchak 45 daraja d32 | 1972 | UZS
+AQUA LINE burchak 45 daraja d40 | 3462 | UZS
+AQUA LINE burchak 45 daraja d50 | 6005 | UZS
+AQUA LINE burchak 45 daraja d63 | 12002 | UZS
+
+## Truba va fitinglar :: PPR fitinglar :: AQUA LINE :: dona :: troynik :: fit-troynik :: тройник
+AQUA LINE troynik d20 | 1080 | UZS
+AQUA LINE troynik d25 | 1800 | UZS
+AQUA LINE troynik d32 | 3069 | UZS
+AQUA LINE troynik d40 | 5190 | UZS
+AQUA LINE troynik d50 | 9538 | UZS
+AQUA LINE troynik d63 | 18156 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: adapter :: pe-vtulka :: втулка,фланец,адаптер,полиэтилен
+Flanets ostiga vtulka (adapter) d50 | 18150 | UZS
+Flanets ostiga vtulka (adapter) d63 | 20570 | UZS
+Flanets ostiga vtulka (adapter) d75 | 26620 | UZS
+Flanets ostiga vtulka (adapter) d90 | 30250 | UZS
+Flanets ostiga vtulka (adapter) d110 | 32670 | UZS
+Flanets ostiga vtulka (adapter) d160 | 50820 | UZS
+Flanets ostiga vtulka (adapter) d200 | 133100 | UZS
+Flanets ostiga vtulka (adapter) d250 | 232320 | UZS
+Flanets ostiga vtulka (adapter) d315 | 302500 | UZS
+Flanets ostiga vtulka (adapter) d400 | 847000 | UZS
+Flanets ostiga vtulka (adapter) d500 | 1815000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: burchak :: pe-otvod :: отвод,полиэтиленовый,угол
+Polietilen burchak d50 | 16335 | UZS
+Polietilen burchak d63 | 21417 | UZS
+Polietilen burchak d75 | 27830 | UZS
+Polietilen burchak d90 | 32670 | UZS
+Polietilen burchak d110 | 47795 | UZS
+Polietilen burchak d160 | 133100 | UZS
+Polietilen burchak d200 | 242000 | UZS
+Polietilen burchak d250 | 363000 | UZS
+Polietilen burchak d300 | 726000 | UZS
+Polietilen burchak d400 | 1379400 | UZS
+Polietilen burchak d500 | 3388000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: krestovina :: pe-krestovina :: крестовина,крест
+Polietilen krestovina 90x90 | 121000 | UZS
+Polietilen krestovina 110x110 | 157300 | UZS
+Polietilen krestovina 160x160 | 387200 | UZS
+Polietilen krestovina 200x200 | 726000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: troynik :: pe-troynik :: тройник,полиэтиленовый
+Polietilen troynik d63 PN16 | 25410 | UZS
+Polietilen troynik d75 PN16 | 33880 | UZS
+Polietilen troynik d90 PN16 | 38720 | UZS
+Polietilen troynik d110 | 54450 | UZS
+Polietilen troynik d160 | 145200 | UZS
+Polietilen troynik d200 | 314600 | UZS
+Polietilen troynik d250 | 544500 | UZS
+Polietilen troynik d315 | 726000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: adapter :: pe-perexodnik :: переходник,редукция
+Polietilen o'tkazgich 63x50 | 18150 | UZS
+Polietilen o'tkazgich 75x50 | 19360 | UZS
+Polietilen o'tkazgich 75x63 | 16940 | UZS
+Polietilen o'tkazgich 90x75 | 20570 | UZS
+Polietilen o'tkazgich 110x50 | 21780 | UZS
+Polietilen o'tkazgich 110x63 | 21780 | UZS
+Polietilen o'tkazgich 110x75 | 21780 | UZS
+Polietilen o'tkazgich 110x90 | 30250 | UZS
+Polietilen o'tkazgich 160x90 | 54450 | UZS
+Polietilen o'tkazgich 160x110 | 48400 | UZS
+Polietilen o'tkazgich 200x110 | 96800 | UZS
+Polietilen o'tkazgich 200x160 | 145200 | UZS
+Polietilen o'tkazgich 250x160 | 217800 | UZS
+Polietilen o'tkazgich 250x200 | 242000 | UZS
+Polietilen o'tkazgich 315x250 | 544500 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: troynik :: pe-troynik :: тройник переходник
+Polietilen o'tkazgichli troynik 63x50 | 30250 | UZS
+Polietilen o'tkazgichli troynik 75x50 | 33880 | UZS
+Polietilen o'tkazgichli troynik 75x63 | 33880 | UZS
+Polietilen o'tkazgichli troynik 90x75 | 54450 | UZS
+Polietilen o'tkazgichli troynik 110x50 | 50820 | UZS
+Polietilen o'tkazgichli troynik 110x63 | 50820 | UZS
+Polietilen o'tkazgichli troynik 110x75 | 50820 | UZS
+Polietilen o'tkazgichli troynik 110x90 | 50820 | UZS
+Polietilen o'tkazgichli troynik 160x90 | 114950 | UZS
+Polietilen o'tkazgichli troynik 200x110 | 314600 | UZS
+Polietilen o'tkazgichli troynik 250x200 | 556600 | UZS
+Polietilen o'tkazgichli troynik 315x250 | 968000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: burchak :: pe-otvod :: пол отвод,45
+Polietilen burchak 45 daraja d75 | 25410 | UZS
+Polietilen burchak 45 daraja d90 | 36300 | UZS
+Polietilen burchak 45 daraja d110 | 50820 | UZS
+Polietilen burchak 45 daraja d160 | 145200 | UZS
+Polietilen burchak 45 daraja d200 | 266200 | UZS
+Polietilen burchak 45 daraja d250 | 363000 | UZS
+Polietilen burchak 45 daraja d315 | 786500 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: ABSAN SANAT :: dona :: zaglushka :: pe-zaglushka :: заглушка,пробка
+Polietilen zaglushka d63 | 13310 | UZS
+Polietilen zaglushka d75 | 15730 | UZS
+Polietilen zaglushka d90 | 18150 | UZS
+Polietilen zaglushka d110 | 23595 | UZS
+Polietilen zaglushka d160 | 30250 | UZS
+Polietilen zaglushka d200 | 48400 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: adapter :: pe-vtulka :: втулка,фланец,адаптер
+Flanets ostiga vtulka (adapter) CHINA d20 | 3025 | UZS
+Flanets ostiga vtulka (adapter) CHINA d25 | 3630 | UZS
+Flanets ostiga vtulka (adapter) CHINA d32 | 4840 | UZS
+Flanets ostiga vtulka (adapter) CHINA d40 | 14520 | UZS
+Flanets ostiga vtulka (adapter) CHINA d50 | 15730 | UZS
+Flanets ostiga vtulka (adapter) CHINA d63 | 18150 | UZS
+Flanets ostiga vtulka (adapter) CHINA d75 | 21780 | UZS
+Flanets ostiga vtulka (adapter) CHINA d90 | 24200 | UZS
+Flanets ostiga vtulka (adapter) CHINA d110 | 27830 | UZS
+Flanets ostiga vtulka (adapter) CHINA d125 | 42350 | UZS
+Flanets ostiga vtulka (adapter) CHINA d140 | 48400 | UZS
+Flanets ostiga vtulka (adapter) CHINA d160 | 54450 | UZS
+Flanets ostiga vtulka (adapter) CHINA d180 | 96800 | UZS
+Flanets ostiga vtulka (adapter) CHINA d200 | 108900 | UZS
+Flanets ostiga vtulka (adapter) CHINA d250 | 181500 | UZS
+Flanets ostiga vtulka (adapter) CHINA d280 | 290400 | UZS
+Flanets ostiga vtulka (adapter) CHINA d315 | 290400 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: troynik :: pe-troynik :: тройник
+Polietilen troynik CHINA 50x50x50 | 14520 | UZS
+Polietilen troynik CHINA 63x63x63 | 19360 | UZS
+Polietilen troynik CHINA 75x75x75 | 30250 | UZS
+Polietilen troynik CHINA 90x90x90 | 42350 | UZS
+Polietilen troynik CHINA 110x110x110 | 60500 | UZS
+Polietilen troynik CHINA 125x125x125 | 96800 | UZS
+Polietilen troynik CHINA 140x140x140 | 139150 | UZS
+Polietilen troynik CHINA 160x160x160 | 151250 | UZS
+Polietilen troynik CHINA 180x180x180 | 266200 | UZS
+Polietilen troynik CHINA 200x200x200 | 302500 | UZS
+Polietilen troynik CHINA 250x250x250 | 544500 | UZS
+Polietilen troynik CHINA 315x315x315 | 1028500 | UZS
+Polietilen troynik CHINA 400x400x400 | 2662000 | UZS
+Polietilen troynik CHINA 500x500x500 | 5142500 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: burchak :: pe-otvod :: отвод,угол,90
+Polietilen burchak CHINA 50x50 | 8470 | UZS
+Polietilen burchak CHINA 63x63 | 13310 | UZS
+Polietilen burchak CHINA 75x75 | 18755 | UZS
+Polietilen burchak CHINA 90x90 | 27830 | UZS
+Polietilen burchak CHINA 110x110 | 43560 | UZS
+Polietilen burchak CHINA 125x125 | 96800 | UZS
+Polietilen burchak CHINA 140x140 | 121000 | UZS
+Polietilen burchak CHINA 160x160 | 127050 | UZS
+Polietilen burchak CHINA 180x180 | 223850 | UZS
+Polietilen burchak CHINA 200x200 | 229900 | UZS
+Polietilen burchak CHINA 250x250 | 363000 | UZS
+Polietilen burchak CHINA 280x280 | 713900 | UZS
+Polietilen burchak CHINA 315x315 | 786500 | UZS
+Polietilen burchak CHINA 400x400 | 1815000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: burchak :: pe-otvod :: пол отвод,45
+Polietilen burchak 45 daraja CHINA 50x50 | 13310 | UZS
+Polietilen burchak 45 daraja CHINA 63x63 | 16335 | UZS
+Polietilen burchak 45 daraja CHINA 75x75 | 26620 | UZS
+Polietilen burchak 45 daraja CHINA 90x90 | 27830 | UZS
+Polietilen burchak 45 daraja CHINA 110x110 | 38720 | UZS
+Polietilen burchak 45 daraja CHINA 125x125 | 84700 | UZS
+Polietilen burchak 45 daraja CHINA 140x140 | 133100 | UZS
+Polietilen burchak 45 daraja CHINA 160x160 | 145200 | UZS
+Polietilen burchak 45 daraja CHINA 180x180 | 169400 | UZS
+Polietilen burchak 45 daraja CHINA 200x200 | 193600 | UZS
+Polietilen burchak 45 daraja CHINA 250x250 | 278300 | UZS
+Polietilen burchak 45 daraja CHINA 315x315 | 544500 | UZS
+Polietilen burchak 45 daraja CHINA 400x400 | 1331000 | UZS
+Polietilen burchak 45 daraja CHINA 500x500 | 2420000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: mufta :: pe-perexodnik :: муфта,соединитель
+Polietilen mufta CHINA 20x20 | 2420 | UZS
+Polietilen mufta CHINA 25x25 | 3630 | UZS
+Polietilen mufta CHINA 32x32 | 4235 | UZS
+Polietilen mufta CHINA 40x40 | 7260 | UZS
+Polietilen mufta CHINA 50x50 | 10890 | UZS
+Polietilen mufta CHINA 63x63 | 14520 | UZS
+Polietilen mufta CHINA 75x75 | 19360 | UZS
+Polietilen mufta CHINA 90x90 | 30250 | UZS
+Polietilen mufta CHINA 110x110 | 48400 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: zaglushka :: pe-zaglushka :: заглушка,пробка
+Polietilen zaglushka CHINA 50x50 | 10890 | UZS
+Polietilen zaglushka CHINA 63x63 | 12100 | UZS
+Polietilen zaglushka CHINA 75x75 | 13310 | UZS
+Polietilen zaglushka CHINA 90x90 | 16940 | UZS
+Polietilen zaglushka CHINA 110x110 | 24200 | UZS
+Polietilen zaglushka CHINA 125x125 | 36300 | UZS
+Polietilen zaglushka CHINA 140x140 | 36300 | UZS
+Polietilen zaglushka CHINA 160x160 | 48400 | UZS
+Polietilen zaglushka CHINA 180x180 | 72600 | UZS
+Polietilen zaglushka CHINA 200x200 | 84700 | UZS
+Polietilen zaglushka CHINA 250x250 | 193600 | UZS
+Polietilen zaglushka CHINA 315x315 | 338800 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: adapter :: pe-perexodnik :: переходник,редукция
+Polietilen o'tkazgich CHINA 50x20 | 7865 | UZS
+Polietilen o'tkazgich CHINA 50x25 | 8228 | UZS
+Polietilen o'tkazgich CHINA 50x32 | 9075 | UZS
+Polietilen o'tkazgich CHINA 50x40 | 12100 | UZS
+Polietilen o'tkazgich CHINA 75x50 | 12100 | UZS
+Polietilen o'tkazgich CHINA 75x63 | 12100 | UZS
+Polietilen o'tkazgich CHINA 90x40 | 19360 | UZS
+Polietilen o'tkazgich CHINA 90x50 | 19360 | UZS
+Polietilen o'tkazgich CHINA 90x63 | 20570 | UZS
+Polietilen o'tkazgich CHINA 90x75 | 20570 | UZS
+Polietilen o'tkazgich CHINA 110x40 | 21780 | UZS
+Polietilen o'tkazgich CHINA 110x50 | 21780 | UZS
+Polietilen o'tkazgich CHINA 110x63 | 26620 | UZS
+Polietilen o'tkazgich CHINA 110x75 | 27830 | UZS
+Polietilen o'tkazgich CHINA 110x90 | 30250 | UZS
+Polietilen o'tkazgich CHINA 125x110 | 42350 | UZS
+Polietilen o'tkazgich CHINA 140x110 | 60500 | UZS
+Polietilen o'tkazgich CHINA 140x125 | 72600 | UZS
+Polietilen o'tkazgich CHINA 160x90 | 60500 | UZS
+Polietilen o'tkazgich CHINA 160x110 | 60500 | UZS
+Polietilen o'tkazgich CHINA 160x125 | 72600 | UZS
+Polietilen o'tkazgich CHINA 160x140 | 72600 | UZS
+Polietilen o'tkazgich CHINA 180x110 | 96800 | UZS
+Polietilen o'tkazgich CHINA 180x125 | 96800 | UZS
+Polietilen o'tkazgich CHINA 180x140 | 96800 | UZS
+Polietilen o'tkazgich CHINA 180x160 | 96800 | UZS
+Polietilen o'tkazgich CHINA 200x90 | 96800 | UZS
+Polietilen o'tkazgich CHINA 200x110 | 96800 | UZS
+Polietilen o'tkazgich CHINA 200x125 | 108900 | UZS
+Polietilen o'tkazgich CHINA 200x140 | 108900 | UZS
+Polietilen o'tkazgich CHINA 200x160 | 121000 | UZS
+Polietilen o'tkazgich CHINA 200x180 | 133100 | UZS
+Polietilen o'tkazgich CHINA 250x110 | 169400 | UZS
+Polietilen o'tkazgich CHINA 250x160 | 181500 | UZS
+Polietilen o'tkazgich CHINA 250x200 | 193600 | UZS
+Polietilen o'tkazgich CHINA 315x110 | 278300 | UZS
+Polietilen o'tkazgich CHINA 315x200 | 290400 | UZS
+Polietilen o'tkazgich CHINA 315x250 | 302500 | UZS
+Polietilen o'tkazgich CHINA 400x200 | 1150000 | UZS
+Polietilen o'tkazgich CHINA 400x250 | 1150000 | UZS
+Polietilen o'tkazgich CHINA 400x315 | 1150000 | UZS
+Polietilen o'tkazgich CHINA 500x400 | 1573000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: troynik :: pe-troynik :: тройник переходник
+Polietilen o'tkazgichli troynik CHINA 63x50x63 | 30250 | UZS
+Polietilen o'tkazgichli troynik CHINA 75x32x75 | 30250 | UZS
+Polietilen o'tkazgichli troynik CHINA 75x40x75 | 30250 | UZS
+Polietilen o'tkazgichli troynik CHINA 75x50x75 | 30250 | UZS
+Polietilen o'tkazgichli troynik CHINA 75x63x75 | 30250 | UZS
+Polietilen o'tkazgichli troynik CHINA 90x40x90 | 42350 | UZS
+Polietilen o'tkazgichli troynik CHINA 90x50x90 | 42350 | UZS
+Polietilen o'tkazgichli troynik CHINA 90x63x90 | 42350 | UZS
+Polietilen o'tkazgichli troynik CHINA 90x75x90 | 42350 | UZS
+Polietilen o'tkazgichli troynik CHINA 110x32x110 | 54450 | UZS
+Polietilen o'tkazgichli troynik CHINA 110x40x110 | 54450 | UZS
+Polietilen o'tkazgichli troynik CHINA 110x50x110 | 54450 | UZS
+Polietilen o'tkazgichli troynik CHINA 110x63x110 | 54450 | UZS
+Polietilen o'tkazgichli troynik CHINA 110x75x110 | 54450 | UZS
+Polietilen o'tkazgichli troynik CHINA 110x90x110 | 54450 | UZS
+Polietilen o'tkazgichli troynik CHINA 125x110x125 | 90750 | UZS
+Polietilen o'tkazgichli troynik CHINA 140x110x140 | 114950 | UZS
+Polietilen o'tkazgichli troynik CHINA 140x125x140 | 127050 | UZS
+Polietilen o'tkazgichli troynik CHINA 160x90x160 | 108900 | UZS
+Polietilen o'tkazgichli troynik CHINA 160x110x160 | 108900 | UZS
+Polietilen o'tkazgichli troynik CHINA 180x110x180 | 205700 | UZS
+Polietilen o'tkazgichli troynik CHINA 180x125x180 | 254100 | UZS
+Polietilen o'tkazgichli troynik CHINA 180x140x180 | 254100 | UZS
+Polietilen o'tkazgichli troynik CHINA 180x160x180 | 278300 | UZS
+Polietilen o'tkazgichli troynik CHINA 200x90x200 | 193600 | UZS
+Polietilen o'tkazgichli troynik CHINA 200x110x200 | 199650 | UZS
+Polietilen o'tkazgichli troynik CHINA 200x125x200 | 290400 | UZS
+Polietilen o'tkazgichli troynik CHINA 200x140x200 | 290400 | UZS
+Polietilen o'tkazgichli troynik CHINA 200x160x200 | 290400 | UZS
+Polietilen o'tkazgichli troynik CHINA 250x110x250 | 423500 | UZS
+Polietilen o'tkazgichli troynik CHINA 250x160x250 | 484000 | UZS
+Polietilen o'tkazgichli troynik CHINA 250x200x250 | 544500 | UZS
+Polietilen o'tkazgichli troynik CHINA 315x110x315 | 556600 | UZS
+Polietilen o'tkazgichli troynik CHINA 315x160x315 | 786500 | UZS
+Polietilen o'tkazgichli troynik CHINA 315x200x315 | 907500 | UZS
+Polietilen o'tkazgichli troynik CHINA 315x250x315 | 1089000 | UZS
+Polietilen o'tkazgichli troynik CHINA 400x315x400 | 3388000 | UZS
+Polietilen o'tkazgichli troynik CHINA 500x400x500 | 4840000 | UZS
+
+## Truba va fitinglar :: Polietilen fitinglar :: CHINA :: dona :: krestovina :: pe-krestovina :: крестовина,крест
+Polietilen krestovina CHINA 50x50 | 30250 | UZS
+Polietilen krestovina CHINA 63x63 | 42350 | UZS
+Polietilen krestovina CHINA 75x75 | 48400 | UZS
+Polietilen krestovina CHINA 90x90 | 72600 | UZS
+Polietilen krestovina CHINA 110x110 | 133100 | UZS
+Polietilen krestovina CHINA 160x160 | 290400 | UZS
+Polietilen krestovina CHINA 200x200 | 532400 | UZS
+
+## Truba va fitinglar :: Kompression fitinglar :: ABSAN SANAT :: dona :: mufta :: komp-mufta :: муфта,компрессионный,зажимной
+Kompression mufta 40x40 | 2.20 | USD
+Kompression mufta 50x50 | 3.00 | USD
+Kompression mufta 63x63 | 4.90 | USD
+Kompression mufta 75x75 | 7.50 | USD
+Kompression mufta 90x90 | 12.50 | USD
+Kompression mufta 110x110 | 24.00 | USD
+
+## Truba va fitinglar :: Kompression fitinglar :: ABSAN SANAT :: dona :: burchak :: komp-burchak :: отвод,угол,компрессионный
+Kompression burchak 40x40 | 2.40 | USD
+Kompression burchak 50x50 | 3.20 | USD
+Kompression burchak 63x63 | 5.50 | USD
+Kompression burchak 75x75 | 8.00 | USD
+Kompression burchak 90x90 | 13.00 | USD
+Kompression burchak 110x110 | 26.00 | USD
+
+## Truba va fitinglar :: Kompression fitinglar :: ABSAN SANAT :: dona :: troynik :: komp-troynik :: тройник,компрессионный
+Kompression troynik 40x40x40 | 3.20 | USD
+Kompression troynik 50x50x50 | 5.30 | USD
+Kompression troynik 63x63x63 | 8.00 | USD
+Kompression troynik 75x75x75 | 12.50 | USD
+Kompression troynik 90x90x90 | 20.00 | USD
+Kompression troynik 110x110x110 | 45.00 | USD
+
+## Truba va fitinglar :: Kompression fitinglar :: ABSAN SANAT :: dona :: troynik :: komp-troynik :: тройник переходник
+Kompression o'tkazgichli troynik 50x40 | 5.50 | USD
+Kompression o'tkazgichli troynik 63x50 | 7.50 | USD
+Kompression o'tkazgichli troynik 75x50 | 9.50 | USD
+Kompression o'tkazgichli troynik 75x63 | 11.20 | USD
+Kompression o'tkazgichli troynik 90x75 | 20.10 | USD
+Kompression o'tkazgichli troynik 110x75 | 40.00 | USD
+Kompression o'tkazgichli troynik 110x90 | 32.00 | USD
+
+## Truba va fitinglar :: Kran va ventillar :: ABSAN SANAT :: dona :: sharkran :: komp-sharkran :: шаровой кран,кран,сharoviy
+Kompression sharli kran d40 | 6.30 | USD
+Kompression sharli kran d50 | 9.20 | USD
+Kompression sharli kran d63 | 14.00 | USD
+Kompression sharli kran d75 | 21.50 | USD
+Kompression sharli kran d90 | 34.00 | USD
+Kompression sharli kran d110 | 44.00 | USD
+
+## Truba va fitinglar :: Kompression fitinglar :: ABSAN SANAT :: dona :: adapter :: komp-perexodnik :: переходник,редукция
+Kompression o'tkazgich 40x32 | 1.50 | USD
+Kompression o'tkazgich 50x32 | 2.30 | USD
+Kompression o'tkazgich 50x40 | 2.80 | USD
+Kompression o'tkazgich 63x40 | 3.40 | USD
+Kompression o'tkazgich 63x50 | 4.20 | USD
+Kompression o'tkazgich 75x50 | 6.00 | USD
+Kompression o'tkazgich 75x63 | 5.70 | USD
+Kompression o'tkazgich 90x75 | 12.00 | USD
+
+## Truba va fitinglar :: Kompression fitinglar :: ABSAN SANAT :: dona :: zaglushka :: komp-zaglushka :: заглушка,пробка
+Kompression zaglushka 40x40 | 1.80 | USD
+Kompression zaglushka 50x50 | 2.00 | USD
+Kompression zaglushka 63x63 | 2.50 | USD
+Kompression zaglushka 75x75 | 4.50 | USD
+
+## Truba va fitinglar :: Xomut va mahkamlagichlar :: NEVO :: dona :: klipsa :: xomut-vreznoy :: врезной хомут,хомут,седелка
+Vreznoy xomut 20/15 | 1.50 | USD
+Vreznoy xomut 25/15 | 1.50 | USD
+Vreznoy xomut 110/32 | 5.50 | USD
+Vreznoy xomut 110/40 | 6.00 | USD
+Vreznoy xomut 125/25 | 6.50 | USD
+Vreznoy xomut 125/32 | 7.00 | USD
+Vreznoy xomut 125/40 | 7.50 | USD
+Vreznoy xomut 140/25 | 7.50 | USD
+Vreznoy xomut 140/32 | 7.50 | USD
+Vreznoy xomut 140/40 | 8.00 | USD
+Vreznoy xomut 160/32 | 7.50 | USD
+Vreznoy xomut 160/40 | 9.00 | USD
+Vreznoy xomut 200/32 | 14.50 | USD
+Vreznoy xomut 200/40 | 15.50 | USD
+
+## Truba va fitinglar :: Xomut va mahkamlagichlar :: ALL AYZEN :: dona :: klipsa :: xomut-vreznoy :: врезной хомут,хомут,седелка
+Vreznoy xomut ALL AYZEN 32/20 | 2.20 | USD
+Vreznoy xomut ALL AYZEN 40/20 | 2.20 | USD
+Vreznoy xomut ALL AYZEN 50/20 | 2.30 | USD
+Vreznoy xomut ALL AYZEN 63/20 | 2.50 | USD
+Vreznoy xomut ALL AYZEN 75/25 | 3.00 | USD
+Vreznoy xomut ALL AYZEN 90/25 | 3.50 | USD
+Vreznoy xomut ALL AYZEN 110/25 | 3.50 | USD
+Vreznoy xomut ALL AYZEN 160/25 | 7.50 | USD
+
+## Truba va fitinglar :: Xomut va mahkamlagichlar :: MAYER :: dona :: klipsa :: xomut-mayer :: хомут,крепеж,резиновый
+Rezinali truba xomuti 1/2" (20-24 mm) | 0.301 | USD
+Rezinali truba xomuti 3/4" (25-28 mm) | 0.323 | USD
+Rezinali truba xomuti 1" (32-35 mm) | 0.355 | USD
+Rezinali truba xomuti 1 1/4" (39-46 mm) | 0.409 | USD
+Rezinali truba xomuti 1 1/2" (48-52 mm) | 0.436 | USD
+Rezinali truba xomuti 2" (60-63 mm) | 0.484 | USD
+Rezinali truba xomuti 2 1/2" (74-80 mm) | 0.688 | USD
+Rezinali truba xomuti 3" (88-94 mm) | 0.747 | USD
+Rezinali truba xomuti 4" (108-116 mm) | 0.827 | USD
+Rezinali truba xomuti 6" (162-170 mm) | 1.379 | USD
+Rezinali truba xomuti 8" (207-219 mm) | 3.300 | USD
+
+## Zapor armatura :: Zadvijkalar :: NEVO :: dona :: ventil :: zadvijka-chuyan :: задвижка,чугунная,30ч39р
+Chuyan zadvijka 30ch39r d50 PN16 | 326700 | UZS
+Chuyan zadvijka 30ch39r d65 PN16 | 375100 | UZS
+Chuyan zadvijka 30ch39r d80 PN16 | 435600 | UZS
+Chuyan zadvijka 30ch39r d100 PN16 | 508200 | UZS
+Chuyan zadvijka 30ch39r d150 PN16 | 907500 | UZS
+Chuyan zadvijka 30ch39r d200 PN16 | 1573000 | UZS
+Chuyan zadvijka 30ch39r d250 PN16 | 3025000 | UZS
+Chuyan zadvijka 30ch39r d300 PN16 | 3751000 | UZS
+Chuyan zadvijka 30ch39r d400 PN16 | 10285000 | UZS
+Chuyan zadvijka 30ch39r d500 PN16 | 16335000 | UZS
+Chuyan zadvijka 30ch39r d630 PN16 (elektr yuritmali) | 26620000 | UZS
+
+## Zapor armatura :: Zadvijkalar :: NEVO :: dona :: ventil :: zadvijka-eco :: задвижка,ECO,чугунная
+Chuyan zadvijka 30ch39r ECO d50 PN16 | 290400 | UZS
+Chuyan zadvijka 30ch39r ECO d65 PN16 | 338800 | UZS
+Chuyan zadvijka 30ch39r ECO d80 PN16 | 375100 | UZS
+Chuyan zadvijka 30ch39r ECO d100 PN16 | 435600 | UZS
+Chuyan zadvijka 30ch39r ECO d150 PN16 | 822800 | UZS
+
+## Zapor armatura :: Zadvijkalar :: NEVO :: dona :: ventil :: zadvijka-latun :: задвижка,латунь,латун
+Chuyan zadvijka 30ch39r latunli d50 PN16 | 411400 | UZS
+Chuyan zadvijka 30ch39r latunli d65 PN16 | 484000 | UZS
+Chuyan zadvijka 30ch39r latunli d80 PN16 | 556600 | UZS
+Chuyan zadvijka 30ch39r latunli d100 PN16 | 653400 | UZS
+
+## Zapor armatura :: Zadvijkalar :: NEVO :: dona :: ventil :: zadvijka-polat :: задвижка,стальная,30ч41нж
+Po'lat zadvijka 30ch41nj d50 PN16 | 605000 | UZS
+Po'lat zadvijka 30ch41nj d80 PN16 | 968000 | UZS
+Po'lat zadvijka 30ch41nj d100 PN16 | 1210000 | UZS
+Po'lat zadvijka 30ch41nj d125 PN16 | 1936000 | UZS
+Po'lat zadvijka 30ch41nj d150 PN16 | 2178000 | UZS
+Po'lat zadvijka 30ch41nj d200 PN16 | 3630000 | UZS
+Po'lat zadvijka 30ch41nj d250 PN16 | 5445000 | UZS
+Po'lat zadvijka 30ch41nj d300 PN16 | 7260000 | UZS
+
+## Zapor armatura :: Zadvijkalar :: NEVO :: dona :: ventil :: zadvijka-chuyan :: задвижка,литейный чугун,30ч6бр
+Quyma chuyan zadvijka 30ch6br d50 PN16 | 411400 | UZS
+Quyma chuyan zadvijka 30ch6br d65 PN16 | 532400 | UZS
+Quyma chuyan zadvijka 30ch6br d80 PN16 | 605000 | UZS
+Quyma chuyan zadvijka 30ch6br d100 PN16 | 677600 | UZS
+Quyma chuyan zadvijka 30ch6br d150 PN16 | 1694000 | UZS
+Quyma chuyan zadvijka 30ch6br d200 PN16 | 2904000 | UZS
+Quyma chuyan zadvijka 30ch6br d250 PN16 | 4598000 | UZS
+Quyma chuyan zadvijka 30ch6br d300 PN16 | 6050000 | UZS
+
+## Zapor armatura :: Zadvijkalar :: NEVO :: dona :: germetik :: prokladka :: прокладка,задвижка,уплотнение
+Zadvijka uchun prokladka d50 | 4235 | UZS
+Zadvijka uchun prokladka d65 | 5445 | UZS
+Zadvijka uchun prokladka d80 | 6655 | UZS
+Zadvijka uchun prokladka d100 | 8470 | UZS
+Zadvijka uchun prokladka d125 | 9680 | UZS
+Zadvijka uchun prokladka d150 | 12100 | UZS
+Zadvijka uchun prokladka d200 | 16335 | UZS
+Zadvijka uchun prokladka d250 | 32670 | UZS
+Zadvijka uchun prokladka d300 | 39930 | UZS
+Zadvijka uchun prokladka d400 | 87120 | UZS
+Zadvijka uchun prokladka d500 | 108900 | UZS
+
+## Zapor armatura :: Zatvor va klapanlar :: NEVO :: dona :: klapan :: zatvor-diskli :: затвор,дисковый,ECO
+Diskli zatvor ECO d50 | 72600 | UZS
+Diskli zatvor ECO d65 | 84700 | UZS
+Diskli zatvor ECO d80 | 108900 | UZS
+Diskli zatvor ECO d100 | 133100 | UZS
+Diskli zatvor ECO d150 | 217800 | UZS
+
+## Zapor armatura :: Zatvor va klapanlar :: NEVO :: dona :: klapan :: zatvor-diskli :: затвор,дисковый,D71X
+Diskli zatvor D71X-10/16 d50 PN16 | 102850 | UZS
+Diskli zatvor D71X-10/16 d65 PN16 | 114950 | UZS
+Diskli zatvor D71X-10/16 d80 PN16 | 127050 | UZS
+Diskli zatvor D71X-10/16 d100 PN16 | 151250 | UZS
+Diskli zatvor D71X-10/16 d150 PN16 | 242000 | UZS
+Diskli zatvor D71X-10/16 d200 PN16 | 411400 | UZS
+Diskli zatvor D71X-10/16 d250 PN16 | 677600 | UZS
+Diskli zatvor D71X-10/16 d300 PN16 | 1028500 | UZS
+
+## Zapor armatura :: Zatvor va klapanlar :: NEVO :: dona :: klapan :: klapan-obratniy :: обратный клапан,чугунный,ТАБ
+Qaytarish klapani chuyan (TAB) d50 PN16 | 96800 | UZS
+Qaytarish klapani chuyan (TAB) d65 PN16 | 127050 | UZS
+Qaytarish klapani chuyan (TAB) d80 PN16 | 163350 | UZS
+Qaytarish klapani chuyan (TAB) d100 PN16 | 205700 | UZS
+Qaytarish klapani chuyan (TAB) d125 PN16 | 278300 | UZS
+Qaytarish klapani chuyan (TAB) d150 PN16 | 326700 | UZS
+Qaytarish klapani chuyan (TAB) d200 PN16 | 750200 | UZS
+Qaytarish klapani chuyan (TAB) d250 PN16 | 1197900 | UZS
+Qaytarish klapani chuyan (TAB) d300 PN16 | 1875500 | UZS
+
+## Zapor armatura :: Filtr va vantuz :: NEVO :: dona :: filtr :: filtr-chuyan :: фильтр,чугунный,грязевик
+Chuyan filtr d50 PN16 | 217800 | UZS
+Chuyan filtr d65 PN16 | 284350 | UZS
+Chuyan filtr d80 PN16 | 338800 | UZS
+Chuyan filtr d100 PN16 | 399300 | UZS
+Chuyan filtr d125 PN16 | 568700 | UZS
+Chuyan filtr d150 PN16 | 701800 | UZS
+Chuyan filtr d200 PN16 | 1815000 | UZS
+Chuyan filtr d250 PN16 | 2081200 | UZS
+Chuyan filtr d300 PN16 | 3267000 | UZS
+
+## Zapor armatura :: Filtr va vantuz :: NEVO :: dona :: klapan :: vantuz :: вантуз,воздухоотводчик
+Vantuz chuyan flanetsli d50 PN16 | 217800 | UZS
+Vantuz chuyan flanetsli d65 PN16 | 254100 | UZS
+Vantuz chuyan flanetsli d80 PN16 | 375100 | UZS
+Vantuz chuyan flanetsli d100 PN16 | 411400 | UZS
+
+## Zapor armatura :: Flanets va kompensator :: NEVO :: dona :: mufta :: demontaj-vstavka :: демонтажная вставка,монтажная
+Demontaj qo'shimchasi d50 PN16 | 423500 | UZS
+Demontaj qo'shimchasi d65 PN16 | 459800 | UZS
+Demontaj qo'shimchasi d80 PN16 | 532400 | UZS
+Demontaj qo'shimchasi d100 PN16 | 665500 | UZS
+Demontaj qo'shimchasi d125 PN16 | 689700 | UZS
+Demontaj qo'shimchasi d150 PN16 | 1149500 | UZS
+Demontaj qo'shimchasi d200 PN16 | 1512500 | UZS
+Demontaj qo'shimchasi d250 PN16 | 1742400 | UZS
+Demontaj qo'shimchasi d300 PN16 | 2057000 | UZS
+
+## Zapor armatura :: Flanets va kompensator :: NEVO :: dona :: mufta :: kompensator :: компенсатор,вибровставка
+Kompensator (vibro qo'shimcha) d50 PN16 | 181500 | UZS
+Kompensator (vibro qo'shimcha) d65 PN16 | 242000 | UZS
+Kompensator (vibro qo'shimcha) d80 PN16 | 266200 | UZS
+Kompensator (vibro qo'shimcha) d100 PN16 | 314600 | UZS
+Kompensator (vibro qo'shimcha) d150 PN16 | 435600 | UZS
+Kompensator (vibro qo'shimcha) d200 PN16 | 580800 | UZS
+Kompensator (vibro qo'shimcha) d250 PN16 | 786500 | UZS
+Kompensator (vibro qo'shimcha) d300 PN16 | 1028500 | UZS
+
+## Zapor armatura :: Flanets va kompensator :: NEVO :: dona :: adapter :: flanets-polat :: фланец,стальной
+Po'lat flanets d32 PN10 | 26000 | UZS
+Po'lat flanets d40 PN10 | 26000 | UZS
+Po'lat flanets d50 PN10 | 27000 | UZS
+Po'lat flanets d65 PN10 | 33000 | UZS
+Po'lat flanets d80 PN10 | 35500 | UZS
+Po'lat flanets d100 PN10 | 39500 | UZS
+Po'lat flanets d150 PN10 | 75020 | UZS
+Po'lat flanets d200 PN10 | 87100 | UZS
+Po'lat flanets d250 PN16 | 143000 | UZS
+Po'lat flanets d300 PN16 | 175000 | UZS
+Po'lat flanets d400 PN16 | 460000 | UZS
+Po'lat flanets d500 PN16 | 620000 | UZS
+
+## Zapor armatura :: Flanets va kompensator :: NEVO :: dona :: asbob :: chuyan-lyuk :: люк,чугунный,канализационный
+Chuyan lyuk d60 (qulfli) | 650000 | UZS
+Chuyan lyuk d70 (qulfli) | 767000 | UZS
+
+## Yong'in jihozlari :: Yong'in shlangi va fitingi :: NEVO :: dona :: shlang :: yongin-shlang :: пожарный шланг,рукав
+Yong'in shlangi d50, 30 metr | 181500 | UZS
+Yong'in shlangi d50, 50 metr | 278300 | UZS
+Yong'in shlangi d65, 30 metr | 205700 | UZS
+Yong'in shlangi d65, 50 metr | 326700 | UZS
+Yong'in shlangi d80, 30 metr | 229900 | UZS
+Yong'in shlangi d80, 50 metr | 387200 | UZS
+Yong'in shlangi d100, 30 metr | 423500 | UZS
+Yong'in shlangi d150, 20 metr | 605000 | UZS
+Yong'in shlangi d200, 20 metr | 847000 | UZS
+
+## Yong'in jihozlari :: Yong'in shlangi va fitingi :: NEVO :: dona :: mufta :: yongin-shlang :: пожарный фитинг,ствол,муфта
+Yong'in fitingi — stvol | 50820 | UZS
+Yong'in fitingi — mufta | 54450 | UZS
+
+## Yong'in jihozlari :: Gidrant va kran :: NEVO :: dona :: sharkran :: yongin-gidrant :: пожарный кран,DN50
+Yong'in krani DN50 | 91900 | UZS
+
+## Yong'in jihozlari :: Gidrant va kran :: NEVO :: dona :: ventil :: yongin-gidrant :: пожарный гидрант,гидрант
+Yong'in gidranti 500 mm (chuyan) | 879200 | UZS
+Yong'in gidranti 750 mm (chuyan) | 929100 | UZS
+Yong'in gidranti 500 mm (bronza) | 1210000 | UZS
+Yong'in gidranti 750 mm (bronza) | 1331000 | UZS
+Yong'in gidranti 1000 mm (bronza) | 1875500 | UZS
+
+## Isitish tizimi :: Suv isitgichlar :: PRADO :: dona :: bak :: boyler-oq :: водонагреватель,бойлер,PRADO
+PRADO CL30W suv isitgich 30 litr, oq | 83.00 | USD
+PRADO CL50W suv isitgich 50 litr, oq | 88.00 | USD
+PRADO CL80W suv isitgich 80 litr, oq | 103.00 | USD
+PRADO CL100W suv isitgich 100 litr, oq | 115.00 | USD
+
+## Isitish tizimi :: Suv isitgichlar :: PRADO :: dona :: bak :: boyler-kichik :: водонагреватель,под мойку,бойлер
+PRADO suv isitgich 10 litr | 75.00 | USD
+PRADO suv isitgich 15 litr | 78.00 | USD
+PRADO suv isitgich 10 litr (rakovina ostiga) | 75.00 | USD
+PRADO suv isitgich 15 litr (rakovina ostiga) | 78.00 | USD
+
+## Isitish tizimi :: Suv isitgichlar :: PRADO :: dona :: bak :: boyler-kumush :: водонагреватель,бойлер,серебристый
+PRADO CL50S suv isitgich 50 litr, kumush | 89.00 | USD
+PRADO CL80S suv isitgich 80 litr, kumush | 104.00 | USD
+PRADO HZT50W suv isitgich 50 litr, gorizontal kumush | 99.00 | USD
+PRADO HZT80W suv isitgich 80 litr, gorizontal kumush | 115.00 | USD
+
+## Isitish tizimi :: Suv isitgichlar :: PRADO :: dona :: bak :: boyler-gorizontal :: водонагреватель,бойлер,серый
+PRADO CL50G suv isitgich 50 litr, kulrang | 89.00 | USD
+PRADO CL80G suv isitgich 80 litr, kulrang | 104.00 | USD
+PRADO HZT50S suv isitgich 50 litr, gorizontal kulrang | 99.00 | USD
+PRADO HZT80S suv isitgich 80 litr, gorizontal kulrang | 115.00 | USD
+
+## Elektr jihozlari :: Transformator podstansiyalari :: NEVO :: komplekt :: asbob :: ktp-ktps :: КТПС,подстанция,трансформатор,АСКУЭ
+KTPS-25/10(6)/0,4 kV podstansiya, 25 kVA (ASKUE bilan) | 22000000 | UZS
+KTPS-40/10(6)/0,4 kV podstansiya, 40 kVA (ASKUE bilan) | 23000000 | UZS
+KTPS-63/10(6)/0,4 kV podstansiya, 63 kVA (ASKUE bilan) | 26000000 | UZS
+KTPS-100/10(6)/0,4 kV podstansiya, 100 kVA (ASKUE bilan) | 29000000 | UZS
+KTPS-160/10(6)/0,4 kV podstansiya, 160 kVA (ASKUE bilan) | 34000000 | UZS
+KTPS-250/10(6)/0,4 kV podstansiya, 250 kVA (ASKUE bilan) | 39000000 | UZS
+
+## Elektr jihozlari :: Transformator podstansiyalari :: NEVO :: komplekt :: asbob :: ktp-gktp :: ГКТП,подстанция,трансформатор,АСКУЭ
+GKTP-100/10(6)/0,4 kV podstansiya, 100 kVA (ASKUE bilan) | 42000000 | UZS
+GKTP-160/10(6)/0,4 kV podstansiya, 160 kVA (ASKUE bilan) | 46000000 | UZS
+GKTP-250/10(6)/0,4 kV podstansiya, 250 kVA (ASKUE bilan) | 55000000 | UZS
+GKTP-400/10(6)/0,4 kV podstansiya, 400 kVA (ASKUE bilan) | 66000000 | UZS
+GKTP-630/10(6)/0,4 kV podstansiya, 630 kVA (ASKUE bilan) | 95000000 | UZS

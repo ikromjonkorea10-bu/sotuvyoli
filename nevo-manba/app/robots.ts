@@ -1,0 +1,18 @@
+import type { MetadataRoute } from "next";
+import { absolute } from "@/lib/seo";
+
+export const dynamic = "force-static";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        // Savat shaxsiy — indekslashning ma'nosi yo'q
+        disallow: ["/savat/"],
+      },
+    ],
+    sitemap: absolute("/sitemap.xml"),
+  };
+}

@@ -1,0 +1,23 @@
+{
+  "_izoh": [
+    "FILIALLAR — hozircha BO'SH, chunki NEVO GROUP ning tasdiqlangan",
+    "filial ma'lumoti bizda yo'q. O'ylab topilgan manzil yozilmaydi.",
+    "",
+    "Nevo o'z filiallarini bergach shu yerga qo'shiladi va saytda",
+    "avtomatik ko'rinadi (mahsulot sahifasida 'qaysi filialda bor',",
+    "buyurtmada 'filialdan olib ketish', futerda manzillar).",
+    "",
+    "Har bir filial shakli:",
+    "{",
+    "  \"id\": \"termiz\",",
+    "  \"name\": \"Termiz\",",
+    "  \"address\": \"...\",",
+    "  \"phone\": \"+998...\",",
+    "  \"hours\": \"09:00 - 18:00\",",
+    "  \"deliveryArea\": \"Termiz shahri va tumanlari\",",
+    "  \"geo\": { \"lat\": 0, \"lon\": 0 },",
+    "  \"active\": true",
+    "}"
+  ],
+  "branches": []
+}

@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nevo-blue: 29 78 216;
+  --nevo-navy: 15 30 62;
+  --background: 250 251 253;
+  --surface: 255 255 255;
+  --border: 226 232 240;
+  --ink: 15 23 42;
+  --muted: 100 116 139;
+  --tint: 240 245 255;
+
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: rgb(var(--background));
+  color: rgb(var(--ink));
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Telegram Mini App xavfsiz zonalari */
+.safe-top { padding-top: max(var(--sat), 0px); }
+.safe-bottom { padding-bottom: max(var(--sab), 0px); }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, rgb(var(--tint)) 25%, rgb(var(--surface)) 37%, rgb(var(--tint)) 63%);
+  background-size: 400% 100%;
+  animation: sh 1.3s ease-in-out infinite;
+}
+@keyframes sh { 0% { background-position: 100% 0 } 100% { background-position: 0 0 } }
+
+:focus-visible {
+  outline: 2px solid rgb(var(--nevo-blue));
+  outline-offset: 2px;
+  border-radius: 4px;
+}
